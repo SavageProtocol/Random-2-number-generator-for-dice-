@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+    display: flex;
+    flex-direction:column;
+    margin-top: 10vh;
+    align-items: center;
+
+
+
+}
+
+.btn{
+    background-color:white;
+    color:black;
+    font-size:3vh;
+    font-weight: 700;
+    height:5vh;
+    width:8vw;
+    border-radius:10px;
+}
+
+.number{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:7vw;
+    color: aliceblue;
+}
